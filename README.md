@@ -1,16 +1,47 @@
-## Hi there 👋
+👋 Hi, I'm Oarabile Mpane
 
-<!--
-**Oarabile-M/Oarabile-M** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Engineering Student at Belgium Campus ITversity  
+💻 Backend Developer | Java • C# • SQL • Node.js  
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👨‍💻 About Me
+
+I am a dedicated and adaptive Bachelor of Computing student specializing in Software Engineering.  
+I have strong experience building backend systems, database-driven applications, and integrating APIs.
+
+I enjoy solving real-world problems and working in collaborative Agile environments.
+
+---
+## 🛠️ Technical Skills
+
+**Languages & Frameworks**
+- Java  
+- C#  
+- SQL  
+- JavaScript  
+- Node.js  
+- HTML & CSS  
+
+**Tools & Platforms**
+- Git  
+- Maven  
+- PostgreSQL  
+- Tomcat  
+- .NET SDK  
+- Bootstrap  
+
+**Practices**
+- API Integration  
+- Agile Methodology  
+- Version Control  
+- Responsive Design  
+
+---
+## 📂 Projects
+🌦️ IoT Weather Web App
+**Tech:** JavaScript, Node.js, Weather API  
+- Integrated real-time weather API  
+- Built responsive UI for mobile users  
+- Used Agile practices and Git collaboration  
